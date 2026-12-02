@@ -48,3 +48,45 @@ implementan exclusivamente mediante Python estándar y NumPy.
 
 Proyecto en desarrollo. Los componentes y las evidencias
 experimentales se incorporan progresivamente.
+
+---
+
+## Información académica
+
+**Universidad CESMAG**
+
+**Asignatura:** Deep Learning – Electiva Disciplinar III
+
+**Docente:** Héctor Mora
+
+### Integrantes
+
+- David Alejandro Getial Rosero
+- Jhelen Xilena Quintas
+- Henry Danilo Jurado
+- Stefhania Ortega
+
+## Documentación y recursos
+
+- [Informe técnico del proyecto](docs/Informe_Tecnico_CESMAG_Deep_Learning_2026.pdf)
+- [Notebook de Kaggle – Tune Qwen](https://www.kaggle.com/code/jhelenquintas/tune-qwen)
+
+## Resultados experimentales
+
+| Indicador | Resultado |
+|---|---:|
+| Candidatos docentes generados | 47 |
+| Soluciones docentes aprobadas | 43 |
+| Ejemplos de entrenamiento | 34 |
+| Ejemplos de validación | 9 |
+| Pruebas funcionales aprobadas de destilación | 92/94 |
+| Generaciones evaluadas de los modelos originales | 80 |
+| Aceleración con caché de textos | 279.85x |
+| Aceleración con caché de secuencias | 119.97x |
+
+Las aceleraciones corresponden a redes de referencia,
+con tres repeticiones y consultas idénticas.
+
+Los resultados corresponden a escenarios experimentales
+controlados y no constituyen una garantía de generalización.
+
