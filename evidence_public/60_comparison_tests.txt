@@ -1,0 +1,13 @@
+test_cache (results_tools.comparison01.test_report.Tests.test_cache) ... ok
+test_changed_manifest (results_tools.comparison01.test_report.Tests.test_changed_manifest) ... ok
+test_changed_prompt (results_tools.comparison01.test_report.Tests.test_changed_prompt) ... ok
+test_changed_summary (results_tools.comparison01.test_report.Tests.test_changed_summary) ... ok
+test_missing_sample (results_tools.comparison01.test_report.Tests.test_missing_sample) ... ok
+test_output (results_tools.comparison01.test_report.Tests.test_output) ... ok
+test_pending (results_tools.comparison01.test_report.Tests.test_pending) ... ok
+test_valid (results_tools.comparison01.test_report.Tests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.885s
+
+OK

@@ -1,0 +1,2 @@
+SUMMARY {"candidates": 47, "accepted": 43, "held": ["KD005", "KD015", "KD017", "KD038"], "groups": 24, "train": 34, "validation": 9, "train_by_kind": {"text": 18, "encoded": 16}, "validation_by_kind": {"text": 5, "encoded": 4}, "imports": {"numpy": 43, "re": 20}, "max_cross_split_jaccard": 0.7139130434782609, "reserved_tasks": 2, "reserved_sha256": "2a26f658ef66d7efb0ee980022ab4162af3081bdc99e70e88d7c3ba75dc8fc64", "problems": []}
+OUTPUT /home/deepadmin/ai-lab/results/distillation/consolidated/20261130T213840628448Z

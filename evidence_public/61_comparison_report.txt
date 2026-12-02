@@ -1,0 +1,27 @@
+# Comparación experimental — punto 8
+
+Protocolo: `frozen01_explicit_contract`
+
+| Modelo | Estado | pass@1 | pass@2 | pass@3 | Sintaxis/política | Latencia (s) | RAM sistema (MiB) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Qwen original | Medido | 0.00% | 0.00% | 0.00% | 55.00% | 107.90 | 2209.79 |
+| DeepSeek original | Medido | 0.00% | 0.00% | 0.00% | 50.00% | 165.56 | 2498.83 |
+| Tune_Qwen | Pendiente | — | — | — | — | — | — |
+| Tune_DeepSeek | Pendiente | — | — | — | — | — | — |
+
+## Caché (referencias, consultas idénticas)
+
+| Tipo | Mediana miss (s) | Mediana hit (s) | Aceleración |
+|---|---:|---:|---:|
+| text | 1.352266 | 0.004832 | 279.85× |
+| encoded | 1.744634 | 0.014542 | 119.97× |
+
+## Límites y advertencias
+
+- Four controlled tasks, five samples per task; no broad generalization claim.
+- Cache uses isolated reference code, not LLM-generated networks.
+- System RAM peak is not model-only RAM.
+- API cost, connectivity, privacy and architecture fidelity need separate evidence.
+- File consistency checks are not authentication or reruns.
+
+OUTPUT /home/deepadmin/ai-lab/results/comparison/comparison01/20261202T013232387747Z
