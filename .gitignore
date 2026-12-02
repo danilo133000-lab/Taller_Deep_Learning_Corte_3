@@ -1,0 +1,52 @@
+.venv/
+venv/
+__pycache__/
+.env
+
+# Entornos virtuales y archivos temporales
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.cache/
+
+# Credenciales y configuraciones privadas
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+token.json
+
+# Archivos comprimidos y modelos pesados
+*.zip
+*.tar.gz
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.npz
+
+# Registros y archivos temporales
+*.log
+logs/
+*.tmp
+
+# Evidencias pendientes de revision
+/evidence/
+/results/
+/artifacts/
+
+# Componentes reservados o pendientes de revision
+/benchmark/*
+/fine_tuning/
+/mcp_server/
+
+# Evaluador V6 autorizado para publicación
+!/benchmark/cases_v6.py
+!/benchmark/evaluator_v6.py
+!/benchmark/reference_v6.py
+!/benchmark/worker_v6.py

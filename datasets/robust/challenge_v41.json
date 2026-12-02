@@ -1,0 +1,254 @@
+{
+  "text": {
+    "cal": {
+      "hardware": [
+        "La carcasa se abre porque la batería se deformó",
+        "El ventilador vibra incluso en el menú UEFI",
+        "El conector de alimentación está flojo y se interrumpe la corriente",
+        "El papel sale arrugado por un engranaje roto"
+      ],
+      "software": [
+        "El editor no guarda porque el complemento genera una excepción",
+        "El archivo de configuración de Windows quedó ilegible",
+        "La aplicación falla al cargar una DLL ausente",
+        "El controlador instalado impide iniciar el escáner"
+      ],
+      "redes": [
+        "El gateway de la oficina no pertenece al segmento local",
+        "La VPN no puede negociar el túnel con otra sede",
+        "Un registro DNS apunta a una IP equivocada",
+        "El switch descarta tramas de la VLAN autorizada"
+      ]
+    },
+    "test": {
+      "hardware": [
+        "El portátil pierde alimentación al tocar la clavija aunque el sistema funciona",
+        "El panel muestra manchas incluso en el menú UEFI",
+        "El rodillo de la impresora está partido aunque recibe trabajos",
+        "La fuente de poder se corta bajo carga y entrega voltajes inestables",
+        "El lector USB tiene contactos arrancados",
+        "El ventilador del equipo está inmóvil por daño del eje",
+        "El módulo de memoria falla también en otro computador",
+        "La bisagra de la tapa se desprendió y rompió la carcasa"
+      ],
+      "software": [
+        "La licencia del editor caducó y no permite exportar aunque hay Internet",
+        "La macro de Excel termina con una excepción de ejecución",
+        "La cola local de impresión falla por un servicio deshabilitado",
+        "Un complemento del navegador impide abrir sus pestañas",
+        "El instalador rechaza el usuario por permisos insuficientes",
+        "La DLL requerida por la aplicación no está instalada",
+        "La cuenta de Windows carga un perfil temporal por archivos corruptos",
+        "El programa dejó de reconocer los documentos después de actualizarlo"
+      ],
+      "redes": [
+        "El equipo navega pero no accede a otra sede por ausencia de ruta",
+        "Los clientes reciben una IP repetida del servidor DHCP",
+        "La VPN pierde el túnel al pasar a otra subred",
+        "La impresora local funciona pero el firewall bloquea su puerto remoto",
+        "El gateway está fuera del segmento asignado al equipo",
+        "El DNS responde con una dirección equivocada para el dominio",
+        "La oficina pierde comunicación por una VLAN incorrecta en el switch",
+        "El punto de acceso tiene interferencia y pierde paquetes inalámbricos"
+      ]
+    },
+    "cal_neg": [
+      "Necesito preparar una cena para seis personas",
+      "La película tiene una historia muy interesante",
+      "El equipo no funciona",
+      "El computador presenta problemas",
+      "Mi solicitud es reservar un hotel",
+      "El banco aprobó mi crédito",
+      "Quiero configurar una receta de cocina",
+      "La impresora no responde"
+    ],
+    "test_neg": [
+      "El programa de televisión comienza a las ocho",
+      "Me gustaría reservar un restaurante para celebrar un cumpleaños",
+      "El equipo ganó el partido por dos goles",
+      "La red de pesca está rota",
+      "La memoria de mi infancia es muy bonita",
+      "El sistema solar tiene ocho planetas",
+      "La aplicación del fertilizante debe ser semanal",
+      "El portátil no funciona y no sabemos por qué",
+      "La impresora presenta un problema sin más detalles",
+      "El disco hace ruido y además la VPN no conecta",
+      "El servidor se comporta de forma extraña",
+      "La pantalla no funciona"
+    ]
+  },
+  "semantic": {
+    "cal": {
+      "animales": [
+        "canguro",
+        "marmota",
+        "comadreja",
+        "perezoso",
+        "tejón",
+        "jabalí"
+      ],
+      "alimentos": [
+        "acelga",
+        "pistacho",
+        "almendra",
+        "kéfir",
+        "berenjena",
+        "rábano"
+      ],
+      "herramientas": [
+        "llana",
+        "escariador",
+        "avellanador",
+        "desarmador",
+        "punzón",
+        "ingletadora"
+      ]
+    },
+    "test": {
+      "animales": [
+        "tapir",
+        "suricata",
+        "lémur",
+        "armadillo",
+        "mapache",
+        "hurón",
+        "erizo",
+        "surubí"
+      ],
+      "alimentos": [
+        "chirimoya",
+        "guanábana",
+        "espárrago",
+        "alcachofa",
+        "apio",
+        "centeno",
+        "cacao",
+        "nuez"
+      ],
+      "herramientas": [
+        "podadora",
+        "dinamómetro",
+        "gubia",
+        "remachador",
+        "escobilla",
+        "soplete",
+        "micrómetro",
+        "desbrozadora"
+      ]
+    },
+    "cal_neg": [
+      "planeta",
+      "océano",
+      "poema",
+      "vestido",
+      "trueno",
+      "ciudad"
+    ],
+    "test_neg": [
+      "montaña",
+      "galaxia",
+      "canción",
+      "edificio",
+      "mercado",
+      "cortina",
+      "banco",
+      "nube"
+    ]
+  },
+  "completion": {
+    "cal": {
+      "a": [
+        "alm?cén",
+        "c?rbón",
+        "m?dera",
+        "t?bla",
+        "pl?za"
+      ],
+      "e": [
+        "c?menterio",
+        "f?stival",
+        "t?mplo",
+        "p?rgamino",
+        "r?spaldo"
+      ],
+      "i": [
+        "l?bro",
+        "f?ltro",
+        "t?midez",
+        "v?drio",
+        "p?loto"
+      ],
+      "o": [
+        "f?ndo",
+        "c?lmena",
+        "p?lvo",
+        "t?rnillo",
+        "r?stro"
+      ],
+      "u": [
+        "c?bierto",
+        "s?bida",
+        "f?nda",
+        "c?erda",
+        "p?lpo"
+      ]
+    },
+    "test": {
+      "a": [
+        "est?nte",
+        "m?rcador",
+        "c?scabel",
+        "p?stilla",
+        "gr?fito",
+        "p?ñuelo"
+      ],
+      "e": [
+        "r?lieve",
+        "pr?sente",
+        "s?lva",
+        "d?streza",
+        "r?flejo",
+        "h?rrero"
+      ],
+      "i": [
+        "s?lvestre",
+        "m?croscopio",
+        "p?ncel",
+        "l?món",
+        "p?rata",
+        "s?mbiosis"
+      ],
+      "o": [
+        "c?mpás",
+        "m?sca",
+        "b?rdado",
+        "r?ble",
+        "c?smos",
+        "p?rtada"
+      ],
+      "u": [
+        "m?ndo",
+        "r?ta",
+        "b?zo",
+        "d?razno",
+        "s?elo",
+        "c?mbre"
+      ]
+    },
+    "cal_neg": [
+      "c?sa",
+      "p?so",
+      "m?sa",
+      "p?lo",
+      "l?na"
+    ],
+    "test_neg": [
+      "c?ma",
+      "p?na",
+      "s?la",
+      "p?ra",
+      "t?la",
+      "c?ro"
+    ]
+  }
+}

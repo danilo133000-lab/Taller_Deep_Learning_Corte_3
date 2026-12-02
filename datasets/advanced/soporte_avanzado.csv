@@ -1,0 +1,133 @@
+split,label,input
+train,hardware,La pantalla tiene líneas incluso antes de arrancar Windows
+train,hardware,El disco emite chasquidos durante el encendido
+train,hardware,La memoria RAM falla en una prueba fuera del sistema operativo
+train,hardware,El ventilador no gira y el procesador se recalienta
+train,hardware,El puerto USB está partido físicamente
+train,hardware,La batería está inflada y deforma la carcasa
+train,hardware,La fuente de poder entrega voltajes inestables
+train,hardware,El teclado tiene teclas hundidas después de un golpe
+train,hardware,El monitor pierde imagen al mover el cable de video
+train,hardware,La bisagra rota impide cerrar el portátil
+train,hardware,El SSD desaparece también en la BIOS
+train,hardware,El conector de carga tiene una soldadura suelta
+train,hardware,La impresora atasca papel por un rodillo desgastado
+train,hardware,El equipo no enciende y se confirma daño en la placa
+train,hardware,El disipador está obstruido por polvo
+train,hardware,El cable de alimentación está cortado
+train,hardware,La cámara tiene el lente quebrado
+train,hardware,El disco presenta sectores defectuosos en el diagnóstico
+train,hardware,La pantalla se rompe después de una caída
+train,hardware,El botón de encendido no hace contacto
+train,hardware,El tóner derrama polvo por una pieza rota
+train,hardware,La tarjeta de sonido está dañada físicamente
+train,hardware,El equipo se apaga cuando sube la temperatura
+train,hardware,El lector de tarjetas tiene pines doblados
+validation,hardware,La imagen se distorsiona al flexionar el conector HDMI
+validation,hardware,La batería no carga y el diagnóstico confirma celdas dañadas
+validation,hardware,El ventilador del portátil roza contra su carcasa
+validation,hardware,El teclado falla también dentro de la BIOS
+validation,hardware,El cable USB tiene un terminal roto
+validation,hardware,La impresora mancha el papel por el tambor rayado
+validation,hardware,El SSD no es detectado en otro computador
+validation,hardware,La placa tiene un capacitor quemado
+test,hardware,El sistema muestra errores de disco y el diagnóstico físico confirma sectores dañados
+test,hardware,El controlador de la pantalla está actualizado pero el panel presenta grietas
+test,hardware,La conexión de red funciona pero la carcasa del portátil tiene la bisagra quebrada
+test,hardware,Windows arranca normalmente aunque el ventilador está bloqueado
+test,hardware,El equipo pierde energía al mover el conector de carga
+test,hardware,El monitor tiene una franja negra visible desde la BIOS
+test,hardware,La impresora funciona por red pero su rodillo no recoge papel
+test,hardware,El teclado no responde en ningún sistema por un cable interno roto
+test,hardware,El almacenamiento falla en otro equipo y emite chasquidos
+test,hardware,El procesador alcanza temperatura alta por un disipador mal colocado
+test,hardware,La memoria presenta errores reproducibles al intercambiar módulos
+test,hardware,La batería se hincha aunque el software indica carga completa
+train,software,Windows no instala una actualización por archivos corruptos
+train,software,Excel se cierra al abrir un complemento
+train,software,El programa solicita renovar su licencia
+train,software,El navegador no inicia después de instalar una extensión
+train,software,La aplicación no puede cargar una biblioteca DLL
+train,software,El sistema operativo entra en bucle después de actualizar
+train,software,El antivirus pone un archivo ejecutable en cuarentena
+train,software,La impresora no aparece por falta del controlador
+train,software,Un documento no abre por incompatibilidad de formato
+train,software,El servicio de impresión está detenido en Windows
+train,software,La aplicación muestra una excepción al guardar
+train,software,El instalador falla por permisos insuficientes
+train,software,La cuenta local no inicia sesión por perfil dañado
+train,software,La hoja de cálculo tiene una macro bloqueada
+train,software,El programa requiere una versión más reciente de Python
+train,software,El sistema no reconoce el formato del archivo
+train,software,La aplicación consume recursos por un proceso bloqueado
+train,software,El editor pierde su configuración tras una actualización
+train,software,El navegador abre una página por una extensión mal configurada
+train,software,El archivo ejecutable depende de un componente ausente
+train,software,El sistema muestra pantalla azul tras instalar un driver
+train,software,El usuario no puede editar el documento por permisos de la aplicación
+train,software,La aplicación de contabilidad falla por una configuración inválida
+train,software,El cliente de correo no arranca por un perfil corrupto
+validation,software,La licencia de Office está vencida aunque Internet funciona
+validation,software,El instalador necesita una biblioteca que no está presente
+validation,software,El escáner funciona en otro programa pero falta su driver
+validation,software,La actualización dejó un servicio de Windows deshabilitado
+validation,software,La extensión del navegador produce cierres inesperados
+validation,software,La aplicación se congela por una macro defectuosa
+validation,software,El perfil del programa tiene archivos de configuración dañados
+validation,software,El documento usa un formato que el editor no admite
+test,software,El disco pasa las pruebas físicas pero Windows no arranca después de actualizar
+test,software,La red responde correctamente y Excel se cierra al ejecutar una macro
+test,software,La impresora está encendida pero el controlador no es compatible con el sistema
+test,software,El portátil tiene memoria suficiente aunque el programa falla al cargar una DLL
+test,software,El acceso a Internet funciona pero el navegador se bloquea por una extensión
+test,software,El servidor responde y la aplicación rechaza el archivo por su formato
+test,software,La cámara funciona en otra aplicación pero el programa no tiene permiso de acceso
+test,software,El programa no abre porque su licencia expiró
+test,software,La pantalla azul empezó después de instalar un controlador incompatible
+test,software,La cuenta inicia sesión con un perfil temporal corrupto
+test,software,El archivo de configuración del editor no se puede interpretar
+test,software,El servicio local de impresión se detiene por una actualización defectuosa
+train,redes,El DHCP no asigna direcciones IP
+train,redes,El DNS no resuelve nombres de dominio
+train,redes,El router pierde la conexión con el proveedor
+train,redes,La VPN no establece el túnel
+train,redes,Dos computadores tienen la misma dirección IP
+train,redes,El switch tiene una VLAN mal configurada
+train,redes,La red inalámbrica pierde señal en otra oficina
+train,redes,El gateway no responde desde el equipo
+train,redes,Los paquetes se pierden al llegar al servidor
+train,redes,El firewall bloquea el puerto de comunicación remoto
+train,redes,La máscara de subred no corresponde al segmento
+train,redes,La ruta hacia otra sede no está registrada
+train,redes,El servidor de archivos no responde desde otra subred
+train,redes,El punto de acceso no anuncia el SSID esperado
+train,redes,El enlace Ethernet negocia una velocidad incorrecta
+train,redes,El proxy no permite salir a Internet
+train,redes,El servidor no es accesible por una regla NAT incorrecta
+train,redes,El cable de red no establece enlace con el switch
+train,redes,La conexión inalámbrica se cae por interferencia
+train,redes,El ping al router presenta pérdidas
+train,redes,La puerta de enlace está configurada con otra IP
+train,redes,El puerto de red está asignado a otra VLAN
+train,redes,La VPN se desconecta al cambiar de segmento
+train,redes,El dominio no se resuelve desde el servidor DNS
+validation,redes,El equipo tiene IP automática pero el DHCP no responde
+validation,redes,El servidor es accesible por IP pero no por nombre DNS
+validation,redes,El router responde pero no existe ruta a otra sede
+validation,redes,La conexión VPN falla por una regla del firewall
+validation,redes,El switch asigna el puerto a una VLAN equivocada
+validation,redes,El WiFi pierde paquetes por interferencia
+validation,redes,La puerta de enlace no pertenece a la subred
+validation,redes,El NAT no redirige el puerto al servidor
+test,redes,Windows y el navegador funcionan pero el DNS no resuelve los dominios
+test,redes,La impresora imprime localmente pero no recibe trabajos de otra VLAN
+test,redes,La tarjeta de red está sana y dos equipos usan la misma IP
+test,redes,El programa funciona en localhost pero el firewall bloquea su puerto remoto
+test,redes,El servidor tiene el servicio activo pero falta una ruta hacia su subred
+test,redes,El portátil conecta por cable pero el WiFi pierde señal por interferencia
+test,redes,El DHCP entrega una dirección de un segmento incorrecto
+test,redes,La aplicación no llega al servidor porque la VPN pierde el túnel
+test,redes,El switch no comunica las oficinas por una configuración VLAN incorrecta
+test,redes,El router tiene salida a Internet pero el equipo usa otra puerta de enlace
+test,redes,La red presenta pérdida de paquetes al hacer ping al gateway
+test,redes,El DNS del proveedor no responde aunque el enlace Ethernet funciona

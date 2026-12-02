@@ -1,0 +1,85 @@
+split,label,text
+train,hardware,El ventilador del procesador hace ruido
+train,hardware,La memoria RAM presenta errores
+train,hardware,El disco duro no gira
+train,hardware,La pantalla muestra líneas verticales
+train,hardware,El teclado tiene teclas dañadas
+train,hardware,La batería del portátil no carga
+train,hardware,El mouse tiene un botón roto
+train,hardware,La fuente de poder no enciende
+train,hardware,El procesador se calienta demasiado
+train,hardware,La placa base tiene un conector dañado
+train,hardware,El disco SSD no aparece en la BIOS
+train,hardware,El monitor parpadea al encender
+train,hardware,La impresora atasca papel en los rodillos
+train,hardware,El puerto USB está físicamente roto
+train,hardware,El ventilador de la torre está detenido
+train,hardware,La memoria RAM no encaja en la ranura
+train,hardware,El cable de alimentación está quemado
+train,hardware,La batería se descarga muy rápido
+train,hardware,El disco duro produce un sonido extraño
+train,hardware,El teclado dejó de responder por humedad
+validation,hardware,El ventilador de la fuente no gira
+validation,hardware,El monitor tiene una línea en la pantalla
+validation,hardware,La memoria RAM está dañada
+validation,hardware,El teclado del portátil tiene un botón roto
+test,hardware,La batería está dañada y no carga
+test,hardware,El ventilador del procesador está detenido
+test,hardware,El disco SSD desaparece de la BIOS
+test,hardware,La fuente de poder produce ruido
+train,software,Windows no permite instalar actualizaciones
+train,software,Excel se cierra al abrir un archivo
+train,software,El programa muestra un error de licencia
+train,software,La aplicación no inicia después de actualizar
+train,software,El navegador se cierra inesperadamente
+train,software,El antivirus no permite ejecutar el programa
+train,software,El sistema operativo presenta un error de inicio
+train,software,Word no puede guardar el documento
+train,software,La instalación del controlador falla
+train,software,El archivo PDF no abre con la aplicación
+train,software,El programa de facturación se bloquea
+train,software,Windows no encuentra una actualización
+train,software,La aplicación requiere una nueva versión
+train,software,El servicio del sistema operativo no inicia
+train,software,El documento de Excel tiene un error de formato
+train,software,La licencia de Office está vencida
+train,software,El instalador del programa queda detenido
+train,software,El navegador perdió sus extensiones
+train,software,El controlador de la impresora no se instala
+train,software,El sistema muestra un error al ejecutar una aplicación
+validation,software,Excel no abre el documento
+validation,software,Windows se bloquea después de una actualización
+validation,software,El programa de Office tiene un error de licencia
+validation,software,El controlador no se puede instalar
+test,software,La aplicación se cierra al guardar un documento
+test,software,El navegador no inicia después de actualizar
+test,software,La licencia del programa está vencida
+test,software,Windows muestra un error de instalación
+train,redes,El equipo no tiene conexión a Internet
+train,redes,Existe un conflicto de direcciones IP
+train,redes,El router no asigna una dirección IP
+train,redes,La red inalámbrica pierde la señal
+train,redes,El cable de red no establece conexión
+train,redes,No responde el servidor DNS
+train,redes,El switch tiene un puerto de red inactivo
+train,redes,La conexión VPN se desconecta
+train,redes,El equipo no obtiene una IP por DHCP
+train,redes,El punto de acceso WiFi está desconectado
+train,redes,El ping al router no responde
+train,redes,La puerta de enlace está mal configurada
+train,redes,El servidor no responde por la red local
+train,redes,La conexión a Internet tiene mucha latencia
+train,redes,El firewall bloquea el tráfico de red
+train,redes,El switch no permite comunicar las VLAN
+train,redes,La dirección IP está duplicada
+train,redes,El DNS no resuelve el nombre del servidor
+train,redes,El WiFi tiene una señal débil
+train,redes,El router pierde la conexión a Internet
+validation,redes,El equipo tiene una IP duplicada
+validation,redes,La conexión WiFi pierde la señal
+validation,redes,El servidor DNS no responde al equipo
+validation,redes,El router no tiene conexión a Internet
+test,redes,El DHCP no asigna una dirección IP
+test,redes,La conexión VPN pierde comunicación con el servidor
+test,redes,El switch tiene problemas de conexión de red
+test,redes,El DNS no resuelve nombres en Internet
